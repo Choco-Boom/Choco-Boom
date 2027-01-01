@@ -47,31 +47,31 @@ Robotics & Mechatronics student tinkering with ROS 2, embedded systems, control,
 ---
 
 - **Modular SIL Toolkit for N-DOF Manipulators (BSc Thesis)**  
-Configurable URDF control and safe trajectory planning software ready for real hardware via *ros2_control*.
-- **Grid-Based Logic Puzzles Solver**  
-Automated solver for Sudoku, Binairo, Queens, Minesweeper, Picross, and more.
+Configurable URDF framework for control and safe trajectory planning, designed to transfer to real hardware via *ros2_control*.
+- **Grid-Based Logic Puzzle Solver**  
+Automated solver handling Sudoku, Binairo, Queens, Minesweeper, Picross, and similar constraint puzzles.
 
 <br>
 
 🛠️ Things I've built
 ---
 
-- **CPR13 – Robotic Arm SIL & Collision Avoidance**  
-ROS 2 (*rclpy*), Gazebo, and RViz environment integrating kinematic/dynamic modeling with Pinocchio.
-- **TurtleBot Navigation**  
-Pure Pursuit + Potential Fields with LiDAR and Docker.
-- **TALOS Turret**  
-Raspberry Pi (OpenCV) + ESP32 target tracking with a Qt HMI.
-- **DH Kinematics Visualizer**  
-3D N-DOF robot generator in MATLAB with automatically solved Forward Kinematics.
-- **River Lock Control**  
-CoDeSys animated automation in LD/ST.
+- **6-DOF Robotic Arm SIL**  
+Modular ROS 2 (*rclpy*), Gazebo, and RViz environment with a custom CLI, Pinocchio kinematics/dynamics, and collision-aware trajectory planning.
+- **TurtleBot Real-World Navigation**  
+Hybrid trajectory-tracking and obstacle-avoidance controller (Pure Pursuit + Potential Fields) using LiDAR, containerized with Docker for reproducible deployment.
+- **N-DOF DH Kinematics Visualizer**  
+MATLAB tool that builds 3D manipulator models and automatically computes Forward Kinematics from Denavit–Hartenberg parameters.
+- **3D-Printed Autonomous Turret**  
+Real-time target-tracking system combining a Raspberry Pi (OpenCV), bidirectional C communication with an ESP32, and a Qt HMI for tuning and manual/auto switching.
+- **Automated River Lock Control**  
+Animated industrial control logic implemented in CoDeSys using Ladder Diagram (LD) and Structured Text (ST).
 - **NEORV32 Synth**  
-Musical keyboard on an iCEBreaker FPGA over Wishbone.
-- **Networked Dominoes (Tiva-C)**  
-Real-time multiplayer game synced across microcontrollers via router.
-- **Poll Web with Cybersecurity Tools**  
-Lightweight web utility built with Google Apps Script using salted SHA-256 password hashing and expirable tokens for User management.
+Musical keyboard running on an iCEBreaker FPGA, integrating a RISC-V soft-core peripheral over the Wishbone bus.
+- **Networked Dominoes**  
+Real-time multiplayer game synchronized across TM4C microcontrollers over a local router.
+- **Web Poll with Security Utilities**  
+Lightweight Google Apps Script app featuring salted SHA-256 password hashing and expiring tokens for user management.
 
 <br>
 <br>
